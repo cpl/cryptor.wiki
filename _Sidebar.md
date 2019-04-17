@@ -10,4 +10,4 @@
 - Code Anatomy
 - Contribution guide
 - Code of conduct
-- License
+- [License](License)
