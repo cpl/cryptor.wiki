@@ -11,3 +11,8 @@
 - Contribution guide
 - Code of conduct
 - [License](License)
+
+## CI
+
+- Travis
+- Coveralls
