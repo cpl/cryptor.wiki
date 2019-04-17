@@ -1,1 +1,13 @@
 # Sidebar
+
+## Development
+
+- Foo
+- Bar
+
+## Documentation
+
+- Code Anatomy
+- Contribution guide
+- Code of conduct
+- License
