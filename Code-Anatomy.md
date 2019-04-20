@@ -2,7 +2,9 @@ This page acts as an index for all Code Anatomy sub-pages. Each file/package of 
 
 ## Project
 
-* [app](Code-Anatomy%3a-app)
-* [crypt](Code-Anatomy%3a-crypt)
-* [p2p](Code-Anatomy%3a-p2p)
-* [tests](Code-Anatomy%3a-tests)
+Name | Description
+-----|-------
+[app](Code-Anatomy%3a-app) | Any runnable software that acts as an interface or tool
+[crypt](Code-Anatomy%3a-crypt) | All cryptographic packages
+[p2p](Code-Anatomy%3a-p2p) | The entirety of networking and networking support packages
+[tests](Code-Anatomy%3a-tests) | Utility functions that aid in testing
