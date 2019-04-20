@@ -7,7 +7,7 @@
 
 ## Documentation
 
-- Code Anatomy
+- [Code Anatomy](Code-Anatomy)
 - Contribution guide
 - Code of conduct
 - [License](License)
