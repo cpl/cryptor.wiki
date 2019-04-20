@@ -1,6 +1,6 @@
 This page acts as an index for all Code Anatomy sub-pages. Each file/package of the source code has a wiki Code Anatomy page for explaining in detail the reasoning and purpose of each struct, function, method, etc.
 
-## Project
+## Project Breakdown
 
 Name | Description
 -----|-------
